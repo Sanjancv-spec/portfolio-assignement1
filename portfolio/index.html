@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sanjan's Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Importing a clean font from Google -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- 1. Header -->
+    <header>
+        <div class="header-container">
+            <h1>Sanjan</h1>
+            <p>AIML Engineering Student | Tech & Logic Enthusiast</p>
+        </div>
+    </header>
+
+    <main class="main-container">
+        <!-- 5. Profile Image & 2. About Section -->
+        <section id="4SFCI140" class="about-section">
+            <img src="https://photo.jpg" alt="Profile photo of Sanjan" class="profile-img">
+            <div class="about-text">
+                <h2>About Me</h2>
+                <p>Hello! I am an 19-year-old engineering student specializing in Artificial Intelligence and Machine Learning. I am passionate about learning how to connect technical development with real-world business solutions. When I am not practicing Python or building logic skills, I am a massive anime fan (having watched over 330 series!). I also love diving into graphically demanding games like <em>Where Winds Meet</em> , and staying active with gym sessions and weekend badminton.</p>
+            </div>
+        </section>
+
+        <!-- 3. Education & Skills -->
+        <section id="education-skills" class="skills-section">
+            <h2>Education & Skills</h2>
+            <div class="flex-row">
+                <div class="education">
+                    <h3>Education</h3>
+                    <ul>
+                        <li><strong>Sahyadri College of Engineering and Management</strong></li>
+                        <li>B.E. in Artificial Intelligence and Machine Learning (AIML)</li>
+                        <li>Second Year (3rd Semester)</li>
+                    </ul>
+                </div>
+                <div class="skills">
+                    <h3>Current Tech Stack & Skills</h3>
+                    <ul>
+                        <li>Python (Foundations & Logic)</li>
+                        <li>HTML5 & CSS3</li>
+                        <li>Git & GitHub</li>
+                        <li>Japanese Language (Hobbyist/Learner)</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Projects -->
+        <section id="projects" class="projects-section">
+            <h2>Recent Projects</h2>
+            <div class="project-card">
+                <h3>Python Banking CLI Simulator</h3>
+                <p>A text-based application using Python dictionaries and loops to manage simulated accounts, handle deposits, and enforce minimum withdrawal balances.</p>
+            </div>
+            <div class="project-card">
+                <h3>Hack Harbor 2026 (Upcoming)</h3>
+                <p>Preparing to collaborate and build logical solutions during the upcoming in-house internship program.</p>
+            </div>
+        </section>
+
+        <!-- Bonus Challenge: JS Counter -->
+        <section id="bonus-counter" class="counter-section">
+            <h2>Bonus: Future Projects Tracker</h2>
+            <p>Projects I plan to build this semester:</p>
+            <div class="counter-widget">
+                <button id="decrease-btn">-</button>
+                <span id="counter-value">3</span>
+                <button id="increase-btn">+</button>
+            </div>
+        </section>
+
+        <!-- 6. Contact Section -->
+        <section id="contact" class="contact-section">
+            <h2>Get In Touch</h2>
+            <form action="#" method="POST" class="contact-form">
+                <input type="text" name="name" placeholder="SANJAN C V" required>
+                <input type="email" name="email" placeholder="sanjancv@gmail.com" required>
+                <textarea name="message" rows="4" placeholder="MinaSan Konnichiwa!!!!" required></textarea>
+                <button type="submit">Send Message</button>
+            </form>
+        </section>
+    </main>
+
+    <!-- 7. Social/GitHub Links -->
+    <footer>
+        <p>Connect with me:</p>
+        <div class="social-links">
+            <a href="https://github.com/Sanjancv-spec" target="_blank">GitHub</a>
+            <a href="mailto:sanjan.ai25@sahyadri.edu.in">Email</a>
+        </div>
+        <p>&copy; 2026 Sanjan. Built from scratch.</p>
+    </footer>
+
+    <!-- JS for Bonus Counter -->
+    <script>
+        let count = 3;
+        const countDisplay = document.getElementById('counter-value');
+        
+        document.getElementById('increase-btn').addEventListener('click', function() {
+            count++;
+            countDisplay.textContent = count;
+        });
+
+        document.getElementById('decrease-btn').addEventListener('click', function() {
+            if (count > 0) {
+                count--;
+                countDisplay.textContent = count;
+            }
+        });
+    </script>
+</body>
+</html>
